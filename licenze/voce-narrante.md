@@ -1,11 +1,12 @@
-# Voce narrante italiana — dalla v0.9.1
+# Doppiaggio italiano v0.9.1
 
-I 39 file MP3 in `narration/` sono sintesi locali dei testi del gioco (parafrasi bibliche per bambini e testi originali), lette dalla voce italiana maschile **«Nicola» (im_nicola)** del modello **Kokoro-82M**.
+Le battute sono sintesi vocali generate durante la preparazione del gioco. Il gioco riproduce gli MP3 locali. La distribuzione della PWA non include i pesi, il motore o una chiamata a servizi di sintesi online.
 
-- Modello Kokoro-82M di hexgrad, **Apache License 2.0**: https://huggingface.co/hexgrad/Kokoro-82M — testo della licenza: https://www.apache.org/licenses/LICENSE-2.0
-- File ONNX e voci usati (`kokoro-v1.0.onnx`, `voices-v1.0.bin`) dal progetto kokoro-onnx (MIT): https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
-- Generazione: `scripts/generate-narration-kokoro.py` (velocità 0,92; silenzi tagliati; volume normalizzato a −16 LUFS; MP3 mono 64 kbit/s). Fonemizzazione con espeak-ng, usato solo come strumento durante la generazione.
-- Il gioco distribuisce soltanto i file audio generati: non include il modello, le voci o il motore. Nessun servizio TTS remoto e nessun servizio a pagamento.
-- Tutte le battute sono lette da una sola voce narrante, non da doppiatori distinti.
+- Modello di sintesi Kokoro-82M v1.0, hexgrad. La scheda identifica i pesi con licenza Apache 2.0. https://huggingface.co/hexgrad/Kokoro-82M
+- Voci di partenza e lingue documentate in https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md
+- Esportazione ONNX e banca voci v1.0 di thewh1teagle, https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
+- Generazione locale con kokoro-onnx 0.4.9, fonetica italiana eSpeak NG e master MP3 con FFmpeg.
+- kokoro-v1.0.onnx SHA256 7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5
+- voices-v1.0.bin SHA256 bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d
 
-Versioni fino alla v0.9: voce Paola di Piper TTS (modello e dataset CC0 di Paola Persico), sostituita su richiesta del committente.
+Le nove voci sono combinazioni di profili sintetici, anche multilingue. Timbri, velocità e pesi sono specificati per ciascun ruolo in scripts/generate-narration.py. Nessun campione vocale di un attore è stato caricato per imitare una persona. La licenza indicata per il modello riguarda i pesi e non attribuisce una licenza all'intero gioco.
