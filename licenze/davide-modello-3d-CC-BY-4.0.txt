@@ -1,0 +1,30 @@
+MODELLO 3D DI DAVIDE
+====================
+
+Modello 3D di Davide creato con Meshy – CC BY 4.0.
+Licenza: Creative Commons Attribuzione 4.0 Internazionale
+https://creativecommons.org/licenses/by/4.0/
+
+File: models/davide.glb
+Generato con Meshy (https://www.meshy.ai/) sul piano gratuito, a partire da
+un'immagine del personaggio creata appositamente per questo progetto.
+
+MODIFICHE APPORTATE
+-------------------
+Il file davide.glb è distribuito SENZA MODIFICHE: mesh, texture, scheletro e le
+animazioni originali "Walking" e "Running" sono identici al file esportato
+(SHA-256 41bb0f73…f036e, verificabile con: sha256sum models/davide.glb).
+
+Durante il gioco il modello viene adattato in tempo reale, senza alterare il file:
+- scala uniforme 1,524 (altezza in gioco circa 1,45 m);
+- velocità di riproduzione di Walking/Running adattata alla velocità di movimento;
+- pose aggiuntive create dal gioco e aggiunte come nuove clip di animazione
+  (Idle_generato, Jump_generato, Suonare_generato, Inginocchio_generato,
+  Saluto_generato), calcolate sullo scheletro del modello;
+- leggero cenno del capo durante i dialoghi;
+- bastone e lira aggiunti come oggetti separati agganciati alle ossa della mano
+  destra e della schiena;
+- filtro anisotropico della texture per una resa più nitida.
+
+Il gioco non contatta Meshy né altri servizi: il modello è salvato localmente
+nel progetto e incluso nella cache offline.

@@ -1,0 +1,28 @@
+ASSET ORIGINALI DEL PROGETTO «DAVIDE – UN CUORE SECONDO DIO»
+
+Questi file sono stati creati per il progetto, in locale, senza servizi esterni, senza servizi AI a
+crediti e senza partire da modelli di terzi. Appartengono al progetto e possono essere distribuiti
+anche a fini commerciali insieme al gioco. Sono modificabili: i sorgenti sono inclusi.
+
+1. PERSONAGGI SECONDARI (versione 0.5)
+   Samuele, Isai, Eliab, Abinadab, Shammah, gli altri quattro fratelli, il servo Elcana,
+   Miriam e il vasaio Ozni.
+   File: models/personaggi/<nome>.glb (dettaglio pieno) e <nome>-bassa.glb (qualità bassa).
+   Sorgente: tools/blender/characters.py (Blender 4.x/5.x, anche come modulo Python «bpy»).
+   Contenuto: forme organiche modellate via codice, volto stilizzato con blend shape (eyeBlink,
+   jawOpen, mouthSmile, browInnerUp), abiti a strati, scheletro con nomi standard
+   (Hips, Spine, Head, LeftArm…), animazioni originali Idle, Walk, Run, Talk, Anoint (Samuele),
+   Wave (Isai). Ottimizzazione: scripts/optimize-characters.mjs (Meshopt, accessori sparsi).
+   Per modificarli: aprire i GLB in Blender, oppure cambiare i parametri del personaggio in
+   CHARACTERS dentro characters.py e rigenerare.
+
+2. CASE DI BETLEMME
+   File: models/original/betlemme-mudbrick-house.glb e -lod2.glb.
+   Sorgente: scripts/make-betlemme-house.py (Blender). Non è un asset Tevy.
+
+3. TEXTURE DI DETTAGLIO DEL MONDO
+   File: textures/dettaglio.jpg (intonaco e pietra, terra battuta, prato).
+   Sorgente: tools/blender/make_textures.py (numpy). Usata dal gioco in proiezione triplanare.
+
+4. ERBA FITTA, ACQUA, CIELO, LUCI
+   Generati dal codice del gioco (src/world/GrassField.tsx, Water.tsx, Atmosphere.tsx).
