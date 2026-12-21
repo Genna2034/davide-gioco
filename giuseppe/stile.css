@@ -1,0 +1,49 @@
+@font-face{font-family:Cinzel;src:url(font/cinzel.ttf)}@font-face{font-family:Nunito;src:url(font/nunito.ttf)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+[hidden]{display:none!important}
+:root{--l:max(20px,env(safe-area-inset-left));--r:max(20px,env(safe-area-inset-right));--b:max(17px,env(safe-area-inset-bottom));--t:max(16px,env(safe-area-inset-top));--cream:#fff8df;--gold:#ffda8b}
+body{margin:0;background:#112629;color:var(--cream);font:650 clamp(15px,1.65vw,20px)/1.34 Nunito,sans-serif;overflow:hidden;touch-action:none}
+.full,#mondo,#ui{position:fixed;inset:0;width:100%;height:100%}#ui{pointer-events:none}#ui button,#stick{pointer-events:auto}
+button{color:inherit;font:800 16px Nunito,sans-serif;background:#f8edc511;border:1px solid #f8edc54d;min-height:44px;padding:8px 19px;border-radius:32px;cursor:pointer;transition:filter .15s,transform .15s}
+button:hover{filter:brightness(1.09)}button:active{transform:scale(.965)}
+.oro{color:#412511;background:linear-gradient(#ffe69e,#efa946);box-shadow:0 4px 0 #9e5e25,0 6px 20px #23160644;border:1px solid #fff4bb;font-weight:900}
+#menu{background:linear-gradient(90deg,#081a23a6 0%,#091e285c 36%,transparent 65%),linear-gradient(0deg,#101318b3,transparent 24%),url(arte/copertina.webp) 67% 46%/cover}
+#titolo{position:absolute;top:48%;transform:translateY(-50%);left:5vw;width:48%;text-align:center;text-shadow:0 2px 12px #231912}
+.kicker,.cap,small{font-size:clamp(11px,1.15vw,15px);font-weight:900;color:var(--gold);letter-spacing:.16em}
+.kicker{display:flex;gap:14px;align-items:center;justify-content:center}.kicker i{height:1px;width:11%;background:#ffe5a7a3}
+h1,h2,h3,strong{font-family:Cinzel,Georgia,serif;margin:0}h1{font-size:min(8.7vw,18vh);letter-spacing:-.05em;line-height:1.13;font-weight:800}h2{font-size:min(2.42vw,6vh);letter-spacing:.062em;color:#ffe1a0}
+.cap{margin:6vh 0 2.7vh;font-size:clamp(10px,1vw,15px);color:var(--cream)}
+#play{padding:12px 30px;font-size:clamp(16px,1.8vw,22px)}
+#restart{margin-left:10px;background:#08212aba}
+footer{position:absolute;bottom:var(--b);left:var(--l);right:var(--r);display:flex;align-items:center;justify-content:space-between;font-size:14px;text-shadow:0 1px 5px #000}footer button{background:#10222bb3}
+#raccolta{position:absolute;top:var(--t);left:var(--l);display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:32px;color:var(--cream);font:800 15px Nunito,sans-serif;text-decoration:none;background:#10222bcc;border:1px solid #f8edc54d}
+.vetro,#hint{background:linear-gradient(120deg,#10242bf7,#182a2ce6);box-shadow:0 5px 25px #0f140c33;border:1px solid #e8c18080;border-radius:20px}
+#task{position:absolute;top:var(--t);left:var(--l);padding:11px 20px;max-width:calc(100% - var(--l) - var(--r) - 62px);font-size:clamp(15px,1.7vw,20px)}
+#task small{display:block;font-size:11px;margin-bottom:3px}
+#pause{position:absolute;right:var(--r);top:var(--t);width:48px;height:48px;padding:0;border-radius:50%}
+#hint{position:absolute;top:24%;left:50%;transform:translateX(-50%);padding:7px 16px;font-size:15px;text-align:center;width:max-content;max-width:90%;color:var(--cream)}
+#energia{font-size:13px;color:var(--gold)}
+#arrow{position:absolute;color:#ffda7c;font-size:32px;line-height:1;text-shadow:0 1px 4px #492301,-1px -1px 1px #633008}
+#controls{position:absolute;inset:0}
+#stick{position:absolute;left:var(--l);bottom:var(--b);height:clamp(95px,19vh,138px);aspect-ratio:1;border:2px solid #ffefbf91;border-radius:50%;background:#18201f61;display:grid;place-items:center;touch-action:none}
+#stick span{height:45%;width:45%;border-radius:50%;background:#fff1c1d9;box-shadow:0 4px 9px #24160440}
+#act{position:absolute;right:var(--r);bottom:calc(var(--b) + 10px);min-height:62px;min-width:105px;font-size:17px}
+#dialog{position:absolute;bottom:var(--b);left:50%;transform:translateX(-50%);display:flex;gap:16px;align-items:center;width:min(950px,100% - var(--l) - var(--r));padding:17px 19px}
+#ritratto{width:72px;height:72px;border-radius:50%;border:2px solid var(--gold);flex-shrink:0}
+.copy{flex:1}.copy strong{letter-spacing:.04em;color:var(--gold);margin-right:12px}.copy small{font-size:11px;letter-spacing:.04em;color:#faecd3cf}.copy p{margin:5px 0 0}
+#avanza{display:flex;align-items:center;gap:9px}#repeat{font-size:23px;padding:0;width:44px}#next{white-space:nowrap}
+#modal{background:#0d192181;backdrop-filter:blur(7px);display:grid;place-items:center}
+#card{width:min(540px,94%);max-height:88%;padding:24px;text-align:center;overflow:auto;touch-action:pan-y}
+h3{font-size:clamp(24px,3vw,34px);line-height:1.15;margin:10px 0}
+#card button{display:block;margin:11px auto 5px;width:min(100%,360px)}
+#card p{margin:12px auto;font-size:17px}#card small{display:block;font-size:12px;letter-spacing:.08em}#card .legal{font-size:13px;opacity:.85}
+@media(max-width:750px),(max-height:480px){#dialog{gap:10px;padding:12px 14px;font-size:15px}#ritratto{width:52px;height:52px}#task{padding:8px 14px}#hint{top:26%;font-size:13px}#card{padding:14px}#card p{font-size:15px}.cap{margin:4.6vh 0 3vh}footer{font-size:12px}#restart{font-size:14px;padding:6px 11px}#play{padding:8px 15px}}
+@media(max-aspect-ratio: 4/5){#menu{background:linear-gradient(0deg,#0c2129 4%,#0d2329df 29%,transparent 68%),url(arte/copertina.webp) 76% top/auto 74% no-repeat;background-color:#0d2329}#titolo{left:1%;width:98%;top:68%}h1{font-size:16vw}h2{font-size:4.6vw}footer span{max-width:60%}#dialog{flex-wrap:wrap}#avanza{width:100%;justify-content:flex-end}.copy small{display:block}#task small{font-size:10px}#task{font-size:14px}#hint{top:18%}}
+
+/* ritratti dei dialoghi: volto ritagliato via CSS dai riferimenti 2D, proporzioni intatte (larghezza in %, altezza auto) */
+#ritratto{background-color:#e9dcc2;background-repeat:no-repeat;background-image:none}
+#ritratto[data-p=Giuseppe]{background-image:url(arte/personaggi/Giuseppe.webp);background-size:341.3% auto;background-position:49.31% 1.21%}
+#ritratto[data-p=GiuseppePastore]{background-image:url(arte/personaggi/GiuseppePastore.webp);background-size:341.3% auto;background-position:49.31% 1.21%}
+#ritratto[data-p=Giacobbe]{background-image:url(arte/personaggi/Giacobbe.webp);background-size:310.3% auto;background-position:48.56% 1.08%}
+#ritratto[data-p=Ruben]{background-image:url(arte/personaggi/Ruben.webp);background-size:341.3% auto;background-position:48.62% 0.81%}
+#ritratto[data-p=Giuda]{background-image:url(arte/personaggi/Giuda.webp);background-size:341.3% auto;background-position:48.62% 1.21%}
