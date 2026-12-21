@@ -1,12 +1,11 @@
-# Voce narrante italiana — v0.4
+# Voce narrante italiana — dalla v0.9.1
 
-I 39 file MP3 sono nuove sintesi dei testi originali/parafrasi del gioco, realizzate localmente con Piper TTS e il modello italiano Paola (medium) pubblicato da Paola Persico.
-- Modello (licenza dichiarata CC0 1.0): https://huggingface.co/paolapersico1/Piper-TTS-Italian
-- Dataset vocale (licenza CC0 1.0): https://huggingface.co/datasets/paolapersico1/Voice-Dataset-Italian
-- Licenza CC0: https://creativecommons.org/publicdomain/zero/1.0/
-- Scheda modello: https://huggingface.co/paolapersico1/Piper-TTS-Italian/blob/main/paola/medium/MODEL_CARD
-- Modello ONNX impiegato (SHA256): 6fc918b5a0ea6137382833dddfa567bffbe6a5060c02043c87192ee59c04210c
-- Motore usato solo per la generazione: https://github.com/OHF-Voice/piper1-gpl (Piper TTS 1.9.2).
-- Il gioco non distribuisce né il motore Piper, né il modello, né il dataset. Distribuisce soltanto i file audio generati. Nessun servizio TTS remoto, nessuna dipendenza di esecuzione da Piper o Meshy.
-- Tutte le battute vengono lette da una sola voce narrante, non da doppiatori distinti.
-- Rigenerazione possibile con scripts/generate-narration.py e il modello locale.
+I 39 file MP3 in `narration/` sono sintesi locali dei testi del gioco (parafrasi bibliche per bambini e testi originali), lette dalla voce italiana maschile **«Nicola» (im_nicola)** del modello **Kokoro-82M**.
+
+- Modello Kokoro-82M di hexgrad, **Apache License 2.0**: https://huggingface.co/hexgrad/Kokoro-82M — testo della licenza: https://www.apache.org/licenses/LICENSE-2.0
+- File ONNX e voci usati (`kokoro-v1.0.onnx`, `voices-v1.0.bin`) dal progetto kokoro-onnx (MIT): https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
+- Generazione: `scripts/generate-narration-kokoro.py` (velocità 0,92; silenzi tagliati; volume normalizzato a −16 LUFS; MP3 mono 64 kbit/s). Fonemizzazione con espeak-ng, usato solo come strumento durante la generazione.
+- Il gioco distribuisce soltanto i file audio generati: non include il modello, le voci o il motore. Nessun servizio TTS remoto e nessun servizio a pagamento.
+- Tutte le battute sono lette da una sola voce narrante, non da doppiatori distinti.
+
+Versioni fino alla v0.9: voce Paola di Piper TTS (modello e dataset CC0 di Paola Persico), sostituita su richiesta del committente.
