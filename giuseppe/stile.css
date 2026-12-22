@@ -38,7 +38,7 @@ h3{font-size:clamp(24px,3vw,34px);line-height:1.15;margin:10px 0}
 #card button{display:block;margin:11px auto 5px;width:min(100%,360px)}
 #card p{margin:12px auto;font-size:17px}#card small{display:block;font-size:12px;letter-spacing:.08em}#card .legal{font-size:13px;opacity:.85}
 @media(max-width:750px),(max-height:480px){#dialog{gap:10px;padding:12px 14px;font-size:15px}#ritratto{width:52px;height:52px}#task{padding:8px 14px}#hint{top:26%;font-size:13px}#card{padding:14px}#card p{font-size:15px}.cap{margin:4.6vh 0 3vh}footer{font-size:12px}#restart{font-size:14px;padding:6px 11px}#play{padding:8px 15px}}
-@media(max-aspect-ratio: 4/5){#menu{background:linear-gradient(0deg,#0c2129 4%,#0d2329df 29%,transparent 68%),url(arte/copertina.webp) 76% top/auto 74% no-repeat;background-color:#0d2329}#titolo{left:1%;width:98%;top:68%}h1{font-size:16vw}h2{font-size:4.6vw}footer span{max-width:60%}#dialog{flex-wrap:wrap}#avanza{width:100%;justify-content:flex-end}.copy small{display:block}#task small{font-size:10px}#task{font-size:14px}#hint{top:18%}}
+@media(max-aspect-ratio: 4/5){#menu{background:linear-gradient(0deg,#0d2329 27%,#0d2329d0 37%,transparent 68%),url(arte/copertina.webp) 76% top/auto 74% no-repeat;background-color:#0d2329}#titolo{left:1%;width:98%;top:68%}h1{font-size:16vw}h2{font-size:4.6vw}footer span{max-width:60%}#dialog{flex-wrap:wrap}#avanza{width:100%;justify-content:flex-end}.copy small{display:block}#task small{font-size:10px}#task{font-size:14px}#hint{top:18%}}
 
 /* ritratti dei dialoghi: volto ritagliato via CSS dai riferimenti 2D, proporzioni intatte (larghezza in %, altezza auto) */
 #ritratto{background-color:#e9dcc2;background-repeat:no-repeat;background-image:none}
@@ -56,3 +56,49 @@ body.carica:after{content:'Preparazione dei personaggi…';position:fixed;inset:
 /* cornice cinematografica e dissolvenze */
 #cornice{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 46%,transparent 58%,#1b0d1c59 100%)}
 #velo{position:fixed;inset:0;z-index:50;pointer-events:none;opacity:0;transition:opacity .7s ease;background:#1a0f0a}#velo.notte{background:#0b1034}#velo.chiuso{opacity:1;pointer-events:auto;transition:opacity .42s ease}
+
+/* ===== sogno dei covoni: comandi contestuali, energia, sottotitoli, abilità ===== */
+#barra{height:9px;width:min(210px,40vw);margin-top:7px;border-radius:9px;background:#0008;border:1px solid #ffda8b80;overflow:hidden}#barra i{display:block;height:100%;width:0;border-radius:9px;background:linear-gradient(90deg,#ff9d2e,#ffe58a);transition:width .25s}
+#controls button{touch-action:none}
+#salta,#schiva,#scatto{position:absolute;border-radius:50%;padding:0}
+#salta{right:var(--r);bottom:calc(var(--b) + 6px);width:88px;height:88px;font-size:17px}
+#schiva{right:calc(var(--r) + 100px);bottom:var(--b);width:66px;height:66px;font-size:14px}
+#scatto{right:calc(var(--r) + 82px);bottom:calc(var(--b) + 78px);width:66px;height:66px;font-size:14px;border-color:#ffda8b}
+#controls .spento{opacity:.45}
+#controls.sogno #act{right:calc(var(--r) + 4px);bottom:calc(var(--b) + 108px);min-height:54px;animation:chiama 1.1s ease-in-out infinite}
+@keyframes chiama{50%{transform:scale(1.06)}}
+#sotto{position:absolute;left:50%;bottom:calc(var(--b) + 8px);transform:translateX(-50%);width:max-content;max-width:min(520px,calc(100% - 460px));min-width:230px;padding:8px 18px;border-radius:16px;background:#0f2023d9;border:1px solid #e8c18066;text-align:center;font-size:16px;pointer-events:none}
+#sotto strong{color:var(--gold);font-size:13px;margin-right:8px}#sotto small{font-size:10px;letter-spacing:.04em;color:#faecd3cf}#sotto.guida{background:#2a1f3ee0;border-color:#d9c2ff80}#sotto.guida #sotto-testo{font-style:italic}
+#abilita{position:absolute;top:calc(var(--t) + 4px);left:50%;transform:translateX(-50%);padding:10px 24px;text-align:center;width:max-content;max-width:min(430px,46%);animation:scendi .5s ease both}#abilita b{display:block;font-family:Cinzel,serif;color:var(--gold);font-size:20px;margin:2px 0}#abilita span{font-size:14px}
+@keyframes scendi{from{opacity:0;margin-top:-20px}}
+#salto-scena{position:absolute;right:var(--r);bottom:var(--b);font-size:14px}
+#palpebre{position:fixed;inset:0;z-index:40;pointer-events:none;overflow:hidden}#palpebre i{position:absolute;left:-30%;width:160%;height:75%;background:#0a0710;box-shadow:0 0 60px 40px #0a0710;transition:transform 1.5s cubic-bezier(.5,0,.4,1)}#palpebre i:first-child{top:0;border-radius:0 0 50% 50%/0 0 34% 34%;transform:translateY(-135%)}#palpebre i:last-child{bottom:0;border-radius:50% 50% 0 0/34% 34% 0 0;transform:translateY(135%)}#palpebre.meta i:first-child{transform:translateY(-56%)}#palpebre.meta i:last-child{transform:translateY(62%)}#palpebre.chiusi i:first-child{transform:translateY(-12%)}#palpebre.chiusi i:last-child{transform:translateY(20%)}
+#velo.oro{background:#ffe2a0}
+.corsoi label{display:flex;align-items:center;gap:14px;margin:8px auto;max-width:360px;font-size:15px}.corsoi input{flex:1;accent-color:#efa946;height:30px;touch-action:pan-x}.corsoi label{justify-content:space-between}
+.abil{list-style:none;padding:0;margin:10px auto;max-width:420px;text-align:left}.abil li{display:flex;justify-content:space-between;gap:14px;padding:7px 4px;border-bottom:1px solid #e8c18033;font-size:15px}.abil span{text-align:right;opacity:.9}.abil .chiusa{opacity:.55}
+@media(max-height:480px){#salta{width:76px;height:76px}#schiva,#scatto{width:58px;height:58px;font-size:12px}#schiva{right:calc(var(--r) + 86px)}#scatto{right:calc(var(--r) + 70px);bottom:calc(var(--b) + 68px)}#controls.sogno #act{bottom:calc(var(--b) + 92px)}#sotto{font-size:14px;padding:6px 14px;max-width:calc(100% - 400px)}#card{max-height:94%}#card button{margin:7px auto 3px}}
+@media(max-aspect-ratio:4/5){#sotto{bottom:calc(var(--b) + 205px);max-width:88%}#abilita{top:calc(var(--t) + 92px);max-width:88%}#hint{bottom:max(22%,250px)}}
+#ui.insogno #hint{bottom:auto;top:19%}
+
+/* ===== correzioni dei cacciatori grafici ===== */
+#hint,#task small,#abilita span,#sotto-testo,#card p,h3{text-wrap:balance}
+#controls.sogno #act{bottom:calc(var(--b) + 152px)}                 /* prima Scatto copriva Raccogli */
+#arrow{width:46px;height:46px;display:grid;place-items:center;border-radius:50%;background:#10242bd9;border:2px solid #ffda8b;font-size:22px;text-shadow:none;padding-left:3px} /* contrasto 1,2 → fondo scuro */
+.corsoi label span{width:64px;text-align:left;flex:none}
+#ui.scena #sotto{bottom:calc(var(--b) + 4px)}
+@media(max-height:520px) and (min-aspect-ratio:1/1){
+ #task{max-width:44%}
+ #abilita,#ui.insogno #hint{left:auto;right:calc(var(--r) + 60px);transform:none;max-width:min(400px,39%);top:var(--t)}  /* a destra della missione, mai sopra */
+ #controls.sogno #act{bottom:calc(var(--b) + 134px)}
+ #card{width:min(660px,94%);padding:12px 18px}#card h3{margin:4px 0;font-size:24px}#card p{margin:7px auto}
+ #card button{display:inline-block;width:calc(50% - 12px);margin:5px 4px;vertical-align:top}
+ .corsoi{display:flex;gap:18px}.corsoi label{flex:1;margin:2px 0;gap:8px}.corsoi label span{width:auto}.corsoi input{min-width:0}
+ .abil{columns:2;column-gap:26px;max-width:none;margin:4px 0}.abil li{break-inside:avoid;padding:5px 2px;font-size:13px}
+}
+@media(max-aspect-ratio:4/5){
+ /* in verticale il pulsante del momento prende il posto di Scatto: non c'è spazio per tutti e due */
+ #controls.sogno #act{bottom:calc(var(--b) + 98px)}#controls.sogno:has(#act:not([hidden])) #scatto{visibility:hidden}
+ footer span{max-width:none;white-space:nowrap;font-size:clamp(11px,3.1vw,15px)}
+ #hint{bottom:calc(var(--b) + 160px)}#ui.insogno #hint{top:calc(var(--t) + 92px)}
+ #sotto{bottom:calc(var(--b) + 160px);font-size:14px;padding:7px 14px}#ui.scena #sotto{bottom:calc(var(--b) + 62px)}
+}

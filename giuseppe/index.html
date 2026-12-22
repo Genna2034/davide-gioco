@@ -10,13 +10,16 @@
 <footer><span>Gennaro Borriello &nbsp;•&nbsp; Vincenzo D’Angelo</span><button id="credits">Crediti</button></footer>
 </section>
 <div id="ui" hidden>
-<div id="task" class="vetro"><small id="luogo"></small><b id="missione"></b><div id="energia"></div></div>
+<div id="task" class="vetro"><small id="luogo"></small><b id="missione"></b><div id="barra" hidden role="img" aria-label="Energia"><i></i></div></div>
 <button id="pause" class="vetro" aria-label="Pausa">Ⅱ</button>
 <div id="hint" hidden></div><div id="arrow" hidden>➤</div>
-<div id="controls" hidden><div id="stick" aria-label="Leva di movimento"><span></span></div><button id="act" class="oro">Chiama</button></div>
+<div id="controls" hidden><div id="stick" aria-label="Leva di movimento"><span></span></div><button id="act" class="oro">Chiama</button><button id="salta" class="oro" hidden>Salta</button><button id="schiva" class="vetro" hidden>Schiva</button><button id="scatto" class="vetro" hidden>Scatto</button></div>
+<div id="sotto" hidden><div><strong id="sotto-chi"></strong><small id="sotto-tipo"></small></div><span id="sotto-testo"></span></div>
+<div id="abilita" class="vetro" hidden><small>NUOVA ABILITÀ</small><b id="ab-nome"></b><span id="ab-testo"></span></div>
+<button id="salto-scena" class="vetro" hidden>Salta la scena ›</button>
 <div id="dialog" class="vetro" hidden><div id="ritratto"></div><div class="copy"><div><strong id="nome"></strong><small id="fonte"></small></div><p id="testo"></p></div><div id="avanza"><button id="repeat" aria-label="Riascolta">↻</button><button class="oro" id="next">Avanti ›</button></div></div>
 </div>
 <section id="modal" hidden class="full"><article id="card" class="vetro"></article></section>
-<div id="velo"></div>
+<div id="palpebre"><i></i><i></i></div><div id="velo"></div>
 <script src="avventura.js"></script>
 </body></html>
