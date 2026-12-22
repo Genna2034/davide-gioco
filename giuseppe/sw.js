@@ -1,8 +1,6 @@
-const name="giuseppe-l1-v3-"+self.registration.scope
-const assets=['./','index.html','stile.css','avventura.js','arte/copertina.webp',...['Giuseppe','GiuseppePastore','Giacobbe','Ruben','Giuda'].map(n=>'arte/personaggi/'+n+'.webp'),'font/cinzel.ttf','font/nunito.ttf','audio/pascolo.mp3','audio/sogno.mp3',...Array.from({length:17},(_,i)=>'audio/v'+i+'.mp3')]
-// i modelli riggati elencati in modelli/riggati/elenco.json (facoltativi) entrano anche loro nella cache
-const riggati=()=>fetch('modelli/riggati/elenco.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(l=>Array.isArray(l)?l.map(x=>'modelli/riggati/'+x.file):[]).catch(()=>[])
-self.oninstall=e=>e.waitUntil(Promise.all([caches.open(name),riggati()]).then(([c,m])=>c.addAll([...assets,'modelli/riggati/elenco.json',...m])).then(()=>self.skipWaiting()))
+const name="giuseppe-l1-v5-"+self.registration.scope
+const assets=['./','index.html','stile.css','avventura.js','arte/copertina.webp','arte/valle.webp','Cast3D/Giuseppe.glb','Cast3D/Giacobbe.glb','Cast3D/Ruben.glb','Cast3D/Giuda.glb',...['Giuseppe','GiuseppePastore','Giacobbe','Ruben','Giuda'].map(n=>'arte/personaggi/'+n+'.webp'),'font/cinzel.ttf','font/nunito.ttf','audio/pascolo.mp3','audio/sogno.mp3',...Array.from({length:17},(_,i)=>'audio/v'+i+'.mp3')]
+self.oninstall=e=>e.waitUntil(caches.open(name).then(c=>c.addAll(assets)).then(()=>self.skipWaiting()))
 // elimina le cache delle versioni precedenti di questo modulo (solo quelle con lo stesso ambito)
 self.onactivate=e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('giuseppe-l1-')&&n.endsWith(self.registration.scope)&&n!==name).map(n=>caches.delete(n)))).then(()=>self.clients.claim()))
 self.onfetch=e=>{

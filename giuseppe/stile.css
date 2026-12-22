@@ -47,3 +47,12 @@ h3{font-size:clamp(24px,3vw,34px);line-height:1.15;margin:10px 0}
 #ritratto[data-p=Giacobbe]{background-image:url(arte/personaggi/Giacobbe.webp);background-size:310.3% auto;background-position:48.56% 1.08%}
 #ritratto[data-p=Ruben]{background-image:url(arte/personaggi/Ruben.webp);background-size:341.3% auto;background-position:48.62% 0.81%}
 #ritratto[data-p=Giuda]{background-image:url(arte/personaggi/Giuda.webp);background-size:341.3% auto;background-position:48.62% 1.21%}
+
+/* suggerimenti in basso, per non coprire gli agnelli e il paesaggio */
+#hint{top:auto;bottom:6%;max-width:49%;pointer-events:none}
+@media(max-aspect-ratio:4/5){#hint{top:auto;bottom:22%;max-width:88%}}
+@media(max-height:500px){#hint{top:auto;font-size:12px;max-width:43%;bottom:4%}}
+body.carica:after{content:'Preparazione dei personaggi…';position:fixed;inset:0;display:grid;place-items:center;background:#142b36;color:#ffe7b0;z-index:99}
+/* cornice cinematografica e dissolvenze */
+#cornice{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 46%,transparent 58%,#1b0d1c59 100%)}
+#velo{position:fixed;inset:0;z-index:50;pointer-events:none;opacity:0;transition:opacity .7s ease;background:#1a0f0a}#velo.notte{background:#0b1034}#velo.chiuso{opacity:1;pointer-events:auto;transition:opacity .42s ease}
