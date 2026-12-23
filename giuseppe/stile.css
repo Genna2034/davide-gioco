@@ -126,3 +126,24 @@ body.carica:after{content:'Preparazione dei personaggi…';position:fixed;inset:
 @media(max-aspect-ratio:4/5){#terra{right:var(--r);bottom:calc(var(--b) + 172px)}#ondab{bottom:calc(var(--b) + 118px)}#ui.celeste #hint{top:calc(var(--t) + 128px);bottom:auto}#ui.celeste:not(.scena) #sotto{bottom:calc(var(--b) + 232px)}#ui.celeste #abilita{top:calc(var(--t) + 128px)}#mappa{top:calc(var(--t) + 56px)}}
 
 @media(orientation:portrait){#bibbia{bottom:calc(var(--b) + 64px)}}
+
+/* ===== schermi insoliti: quasi quadrati, con orario di lato, molto bassi ===== */
+footer{gap:14px}footer button{white-space:nowrap;flex:none}
+#versione{display:block;font-size:11px;font-weight:700;letter-spacing:.02em;color:#fff8dfb8;margin-top:1px}
+@media(max-aspect-ratio:4/5){
+ /* il blocco del titolo poggia sopra la riga dei nomi, quindi non può più finirci sotto */
+ #titolo{top:auto;bottom:calc(var(--b) + 62px);transform:none}h1{font-size:min(16vw,11.5vh)}h2{font-size:min(4.6vw,3.6vh)}.cap{margin:min(4.6vh,34px) 0 min(3vh,22px)}
+ #terra{bottom:calc(var(--b) + 192px)}
+}
+@media(max-height:350px){.kicker{display:none}}
+@media(min-aspect-ratio:4/5){
+ #ui.celeste #task{max-width:calc((100% - var(--l) - var(--r) - 90px)*.47)}
+ #ui.celeste #hint{left:auto;right:calc(var(--r) + 64px);transform:none;max-width:calc((100% - var(--l) - var(--r) - 90px)*.50)}
+ #ui.celeste:not(.scena) #sotto{min-width:0;max-width:min(520px,calc(100% - 2*var(--r) - 368px))}
+}
+@media(max-height:480px) and (min-aspect-ratio:4/5){#ui.celeste:not(.scena) #sotto{max-width:min(520px,calc(100% - 2*var(--r) - 322px))}#terra{right:calc(var(--r) + 158px);bottom:calc(var(--b) + 104px)}}
+#barra{max-width:100%}
+/* in verticale la frase sta in alto, così non copre Giuseppe mentre vola */
+@media(max-aspect-ratio:4/5){#ui.celeste:not(.scena) #sotto{top:calc(var(--t) + 178px);bottom:auto}}
+@media(max-height:350px){#titolo{top:51%}h1{font-size:min(8.7vw,16vh)}.cap{margin:3.4vh 0 2.4vh}}
+@media(min-height:481px) and (min-aspect-ratio:4/5){#terra{right:calc(var(--r) + 180px);bottom:calc(var(--b) + 128px)}}
