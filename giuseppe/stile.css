@@ -147,3 +147,41 @@ footer{gap:14px}footer button{white-space:nowrap;flex:none}
 @media(max-aspect-ratio:4/5){#ui.celeste:not(.scena) #sotto{top:calc(var(--t) + 178px);bottom:auto}}
 @media(max-height:350px){#titolo{top:51%}h1{font-size:min(8.7vw,16vh)}.cap{margin:3.4vh 0 2.4vh}}
 @media(min-height:481px) and (min-aspect-ratio:4/5){#terra{right:calc(var(--r) + 180px);bottom:calc(var(--b) + 128px)}}
+
+/* ===== scelta del livello ===== */
+#livelli{margin-top:12px;background:#10222bcc;font-size:15px}
+#card button.chiuso{opacity:.55;cursor:default;font-size:14px}
+/* ===== livello 3: il viaggio (terra, lino, oro) ===== */
+#ui.viaggio .vetro,#ui.viaggio #hint{background:linear-gradient(120deg,#2a1d12f0,#3a2a1ae0);border-color:#e3bd7d90}
+#titolo3{position:absolute;left:0;right:0;top:46%;transform:translateY(-50%);text-align:center;text-shadow:0 2px 18px #3a2410,0 1px 3px #000a;animation:appare 1.6s ease both}#titolo3 b{display:block;font:800 clamp(18px,2.6vw,30px) Cinzel,serif;letter-spacing:.3em;text-transform:uppercase;color:#ffe6b0}#titolo3 strong{display:block;font-size:clamp(28px,5.6vw,70px);line-height:1.1;color:#fffaf0;padding:0 10px}#titolo3 small{display:block;margin:10px 0}#titolo3 em{font-size:clamp(12px,1.3vw,16px);padding:0 20px;display:block}
+#osserva,#giu{position:absolute;border-radius:50%;padding:0;touch-action:none}#osserva svg{width:30px;height:30px;display:block;margin:0 auto}
+#controls.viaggiando #scatto{right:calc(var(--r) + 98px);bottom:var(--b);width:70px;height:70px}
+#osserva{right:var(--r);bottom:calc(var(--b) + 106px);width:58px;height:58px;color:#ffe39a}
+#giu{right:calc(var(--r) + 74px);bottom:calc(var(--b) + 92px);width:62px;height:62px;font-size:15px;border-color:#ffe39a}#giu.attivo{background:#8a5a24}
+#controls.viaggiando #act{right:calc(var(--r) + 4px);bottom:calc(var(--b) + 176px);min-height:54px;animation:chiama 1.1s ease-in-out infinite}
+#ui.viaggio #segno i{border-color:#ffe0a0}
+#salvato{position:absolute;right:calc(var(--r) + 60px);top:calc(var(--t) + 12px);font-size:12px;font-weight:800;color:#ffe9b8;text-shadow:0 1px 4px #000;animation:appare .3s ease both}
+#buio{position:fixed;inset:0;background:#080504;opacity:0;pointer-events:none;z-index:30}
+#continua{position:fixed;inset:0;display:grid;place-items:center;z-index:45;pointer-events:none;font:800 clamp(30px,7vw,64px) Cinzel,serif;letter-spacing:.16em;color:#ffe2a6;animation:appare 1.6s ease both}
+#ui.viaggio #sotto{z-index:35}#ui.viaggio #salto-scena{z-index:36}
+#velo.buio{background:#080504}
+#velo[data-t]:after{content:attr(data-t);position:absolute;left:0;right:0;top:47%;text-align:center;font:800 clamp(20px,4vw,34px) Cinzel,serif;color:#ffe2a6;letter-spacing:.05em}#velo.oro[data-t]:after{color:#5a3a16}
+#card .dolce{background:#ffda8b1c;border:1px solid #ffda8b50;border-radius:14px;padding:10px 14px}#card .grande{font-size:20px;line-height:1.4}
+@media(min-aspect-ratio:4/5){#ui.viaggio #task{max-width:calc((100% - var(--l) - var(--r) - 90px)*.47)}#ui.viaggio #hint{left:auto;right:calc(var(--r) + 64px);transform:none;top:calc(var(--t) + 2px);bottom:auto;max-width:calc((100% - var(--l) - var(--r) - 90px)*.50)}#ui.viaggio:not(.scena) #sotto{min-width:0;max-width:min(520px,calc(100% - 2*var(--r) - 380px))}#salvato{top:calc(var(--t) + 62px)}#ui.viaggio #abilita{left:auto;right:calc(var(--r) + 64px);transform:none}}
+@media(max-height:480px) and (min-aspect-ratio:4/5){#controls.viaggiando #scatto{right:calc(var(--r) + 84px);width:62px;height:62px}#osserva{bottom:calc(var(--b) + 88px);width:52px;height:52px}#giu{right:calc(var(--r) + 62px);bottom:calc(var(--b) + 78px);width:56px;height:56px}#controls.viaggiando #act{bottom:calc(var(--b) + 88px);right:calc(var(--r) + 128px);min-height:48px}#ui.viaggio:not(.scena) #sotto{max-width:min(520px,calc(100% - 2*var(--r) - 330px))}}
+@media(max-aspect-ratio:4/5){#ui.viaggio #hint{top:calc(var(--t) + 118px);bottom:auto}#ui.viaggio #abilita{top:calc(var(--t) + 118px)}#ui.viaggio:not(.scena) #sotto{top:calc(var(--t) + 172px);bottom:auto}#salvato{top:calc(var(--t) + 114px);right:var(--r)}#livelli{margin-top:10px}#controls.viaggiando #scatto{visibility:visible!important}}
+#ui.viaggio #mappa{background:linear-gradient(120deg,#2a1d12f0,#3a2a1ae0);border-color:#e3bd7d90}
+#ui.viaggio #sotto{background:#2a1d12e6;border-color:#e3bd7d80}#ui.viaggio #sotto.guida{background:#33233de8;border-color:#d9c2ff80}
+#salvato{right:calc(var(--r) + 58px)!important;top:calc(var(--t) + 72px)!important}
+@media(min-aspect-ratio:4/5){#salvato{right:var(--r)!important;top:calc(var(--t) + 110px)!important}}
+@media(max-height:400px){.kicker{display:none}}
+@media(max-height:350px) and (min-aspect-ratio:4/5){#ui.viaggio:not(.scena) #sotto{max-width:200px;font-size:12px;padding:5px 10px}}
+
+/* 0.16: fischio per l'asinello, preghiera, cartelli finali */
+#fischio,#prega{position:absolute;left:var(--l);bottom:calc(var(--b) + clamp(95px,19vh,138px) + 12px);min-height:46px;padding:0 16px;border-radius:26px;font-size:15px;border-color:#ffe39a}
+#prega{color:#ffe9b8}
+@media(max-height:480px){#fischio,#prega{min-height:42px;font-size:14px}}
+#cartello{position:fixed;inset:0;z-index:46;display:grid;place-content:center;text-align:center;pointer-events:none;padding:0 18px;color:#ffe9c4;text-shadow:0 2px 16px #000}
+#cartello[hidden]{display:none}#cartello>*{animation:appare 1.5s ease both}
+#cartello b{display:block;font:800 clamp(30px,7vw,66px) Cinzel,serif;letter-spacing:.14em;color:#ffe2a6}#cartello strong{display:block;font:700 clamp(18px,3.4vw,34px) Cinzel,serif;letter-spacing:.08em}#cartello small{display:block;margin-top:14px;letter-spacing:.26em;font-size:clamp(12px,1.7vw,17px);color:#e3bd7d}
+#cartello .nuovo{animation-delay:2.6s;margin-top:26px}
