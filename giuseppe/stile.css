@@ -185,3 +185,5 @@ footer{gap:14px}footer button{white-space:nowrap;flex:none}
 #cartello[hidden]{display:none}#cartello>*{animation:appare 1.5s ease both}
 #cartello b{display:block;font:800 clamp(30px,7vw,66px) Cinzel,serif;letter-spacing:.14em;color:#ffe2a6}#cartello strong{display:block;font:700 clamp(18px,3.4vw,34px) Cinzel,serif;letter-spacing:.08em}#cartello small{display:block;margin-top:14px;letter-spacing:.26em;font-size:clamp(12px,1.7vw,17px);color:#e3bd7d}
 #cartello .nuovo{animation-delay:2.6s;margin-top:26px}
+/* nelle scene il sottotitolo è largo e basso: copre poco i personaggi */
+@media(min-aspect-ratio:4/5){#ui.scena #sotto{max-width:min(640px,calc(100% - 2*var(--r) - 200px));left:var(--l);right:calc(var(--r) + 170px);margin:0 auto;transform:none;width:fit-content;padding:7px 16px}}
