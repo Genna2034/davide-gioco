@@ -178,12 +178,18 @@ footer{gap:14px}footer button{white-space:nowrap;flex:none}
 @media(max-height:350px) and (min-aspect-ratio:4/5){#ui.viaggio:not(.scena) #sotto{max-width:200px;font-size:12px;padding:5px 10px}}
 
 /* 0.16: fischio per l'asinello, preghiera, cartelli finali */
-#fischio,#prega{position:absolute;left:var(--l);bottom:calc(var(--b) + clamp(95px,19vh,138px) + 12px);min-height:46px;padding:0 16px;border-radius:26px;font-size:15px;border-color:#ffe39a}
+#fischio,#prega,#carezza{position:absolute;left:var(--l);bottom:calc(var(--b) + clamp(95px,19vh,138px) + 12px);min-height:46px;padding:0 16px;border-radius:26px;font-size:15px;border-color:#ffe39a}
 #prega{color:#ffe9b8}
-@media(max-height:480px){#fischio,#prega{min-height:42px;font-size:14px}}
+@media(max-height:480px){#fischio,#prega,#carezza{min-height:42px;font-size:14px}}
 #cartello{position:fixed;inset:0;z-index:46;display:grid;place-content:center;text-align:center;pointer-events:none;padding:0 18px;color:#ffe9c4;text-shadow:0 2px 16px #000}
 #cartello[hidden]{display:none}#cartello>*{animation:appare 1.5s ease both}
 #cartello b{display:block;font:800 clamp(30px,7vw,66px) Cinzel,serif;letter-spacing:.14em;color:#ffe2a6}#cartello strong{display:block;font:700 clamp(18px,3.4vw,34px) Cinzel,serif;letter-spacing:.08em}#cartello small{display:block;margin-top:14px;letter-spacing:.26em;font-size:clamp(12px,1.7vw,17px);color:#e3bd7d}
 #cartello .nuovo{animation-delay:2.6s;margin-top:26px}
 /* nelle scene il sottotitolo è largo e basso: copre poco i personaggi */
 @media(min-aspect-ratio:4/5){#ui.scena #sotto{max-width:min(640px,calc(100% - 2*var(--r) - 200px));left:var(--l);right:calc(var(--r) + 170px);margin:0 auto;transform:none;width:fit-content;padding:7px 16px}}
+
+/* 0.18: Amico, sempre facile da ritrovare */
+#carezza{color:#ffe9b8}
+#amico{position:absolute;left:0;top:0;pointer-events:none;z-index:4}#amico[hidden]{display:none}
+#amico b,#amico span{position:absolute;left:0;transform:translateX(-50%);white-space:nowrap;text-shadow:0 1px 4px #000c,0 0 10px #0008}
+#amico b{top:-12px;padding:3px 11px 4px;border-radius:14px;background:#3a2414c9;border:1px solid #f0c987a0;color:#ffe9bf;font-size:13px}#amico span{top:16px;font-size:12px;color:#fff3d6;font-weight:650}
