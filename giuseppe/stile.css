@@ -193,3 +193,8 @@ footer{gap:14px}footer button{white-space:nowrap;flex:none}
 #amico{position:absolute;left:0;top:0;pointer-events:none;z-index:4}#amico[hidden]{display:none}
 #amico b,#amico span{position:absolute;left:0;transform:translateX(-50%);white-space:nowrap;text-shadow:0 1px 4px #000c,0 0 10px #0008}
 #amico b{top:-12px;padding:3px 11px 4px;border-radius:14px;background:#3a2414c9;border:1px solid #f0c987a0;color:#ffe9bf;font-size:13px}#amico span{top:16px;font-size:12px;color:#fff3d6;font-weight:650}
+/* missione completata: scritta breve che non copre il gioco */
+#cartello.piccolo{inset:auto 0 auto 0;top:16%;place-content:start center}#cartello.piccolo strong{font-size:clamp(20px,4vw,38px);color:#ffe2a6}#cartello.piccolo small{margin-top:6px}#cartello.piccolo .nuovo{margin-top:12px;animation-delay:1.3s}#cartello.piccolo .nuovo strong{font-size:clamp(16px,2.8vw,26px);color:#fff4d6}
+
+body:has(#cartello.piccolo:not([hidden])) #task{opacity:0;transition:opacity .4s}
+#cartello.piccolo{text-shadow:0 1px 3px #2a1606,0 0 14px #2a1606cc,0 2px 26px #2a1606}#cartello.piccolo small{color:#fff3d8;font-weight:800}
